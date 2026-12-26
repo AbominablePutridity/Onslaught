@@ -1,0 +1,8 @@
+# Onslaught material
+newmtl m67_grenade_mat
+Kd 0.9 0.9 0.9
+Ks 0.12 0.12 0.12
+Ns 20.0
+d 1.0
+illum 2
+map_Kd ../../textures/weapons/m67_grenade.png

@@ -1,0 +1,349 @@
+{
+  "ka_bar_knife": {
+    "group": "weapons",
+    "obj": "weapons/ka_bar_knife.obj",
+    "mtl": "weapons/ka_bar_knife.mtl",
+    "texture": "weapons/ka_bar_knife.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 416,
+    "materials": [
+      "steel_dark",
+      "steel_light",
+      "leather_brown"
+    ],
+    "parts": null
+  },
+  "m1911_pistol": {
+    "group": "weapons",
+    "obj": "weapons/m1911_pistol.obj",
+    "mtl": "weapons/m1911_pistol.mtl",
+    "texture": "weapons/m1911_pistol.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 648,
+    "materials": [
+      "steel_dark",
+      "steel_parkerized",
+      "wood_walnut"
+    ],
+    "parts": null
+  },
+  "dual_m1911": {
+    "group": "weapons",
+    "obj": "weapons/dual_m1911.obj",
+    "mtl": "weapons/dual_m1911.mtl",
+    "texture": "weapons/dual_m1911.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 1296,
+    "materials": [
+      "steel_dark",
+      "steel_parkerized",
+      "wood_walnut"
+    ],
+    "parts": null
+  },
+  "mp5_smg": {
+    "group": "weapons",
+    "obj": "weapons/mp5_smg.obj",
+    "mtl": "weapons/mp5_smg.mtl",
+    "texture": "weapons/mp5_smg.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 1330,
+    "materials": [
+      "steel_dark",
+      "polymer_black"
+    ],
+    "parts": null
+  },
+  "m67_grenade": {
+    "group": "weapons",
+    "obj": "weapons/m67_grenade.obj",
+    "mtl": "weapons/m67_grenade.mtl",
+    "texture": "weapons/m67_grenade.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 568,
+    "materials": [
+      "grenade_olive",
+      "steel_light"
+    ],
+    "parts": null
+  },
+  "remington_870": {
+    "group": "weapons",
+    "obj": "weapons/remington_870.obj",
+    "mtl": "weapons/remington_870.mtl",
+    "texture": "weapons/remington_870.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 948,
+    "materials": [
+      "steel_dark",
+      "wood_walnut",
+      "rubber_black"
+    ],
+    "parts": null
+  },
+  "awm_sniper": {
+    "group": "weapons",
+    "obj": "weapons/awm_sniper.obj",
+    "mtl": "weapons/awm_sniper.mtl",
+    "texture": "weapons/awm_sniper.png",
+    "texture_size": [
+      512,
+      256
+    ],
+    "triangles": 1472,
+    "materials": [
+      "polymer_od",
+      "steel_dark",
+      "polymer_black",
+      "glass_lens",
+      "rubber_black"
+    ],
+    "parts": null
+  },
+  "colt_python": {
+    "group": "weapons",
+    "obj": "weapons/colt_python.obj",
+    "mtl": "weapons/colt_python.mtl",
+    "texture": "weapons/colt_python.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 548,
+    "materials": [
+      "steel_dark",
+      "steel_light",
+      "wood_walnut"
+    ],
+    "parts": null
+  },
+  "m249_saw": {
+    "group": "weapons",
+    "obj": "weapons/m249_saw.obj",
+    "mtl": "weapons/m249_saw.mtl",
+    "texture": "weapons/m249_saw.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 1652,
+    "materials": [
+      "steel_parkerized",
+      "polymer_od",
+      "polymer_black",
+      "brass"
+    ],
+    "parts": null
+  },
+  "item_medkit": {
+    "group": "items",
+    "obj": "items/item_medkit.obj",
+    "mtl": "items/item_medkit.mtl",
+    "texture": "items/item_medkit.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 328,
+    "materials": [
+      "medkit_tan",
+      "medkit_red",
+      "gear_dark",
+      "steel_light"
+    ],
+    "parts": null
+  },
+  "item_ammo_box": {
+    "group": "items",
+    "obj": "items/item_ammo_box.obj",
+    "mtl": "items/item_ammo_box.mtl",
+    "texture": "items/item_ammo_box.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 528,
+    "materials": [
+      "ammo_olive",
+      "steel_dark",
+      "ammo_yellow",
+      "brass"
+    ],
+    "parts": null
+  },
+  "item_grenade": {
+    "group": "items",
+    "obj": "items/item_grenade.obj",
+    "mtl": "items/item_grenade.mtl",
+    "texture": "items/item_grenade.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 568,
+    "materials": [
+      "grenade_olive",
+      "steel_light"
+    ],
+    "parts": null
+  },
+  "item_armor_vest": {
+    "group": "items",
+    "obj": "items/item_armor_vest.obj",
+    "mtl": "items/item_armor_vest.mtl",
+    "texture": "items/item_armor_vest.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 560,
+    "materials": [
+      "vest_olive",
+      "pouch_tan",
+      "gear_dark"
+    ],
+    "parts": null
+  },
+  "item_helmet": {
+    "group": "items",
+    "obj": "items/item_helmet.obj",
+    "mtl": "items/item_helmet.mtl",
+    "texture": "items/item_helmet.png",
+    "texture_size": [
+      512,
+      128
+    ],
+    "triangles": 808,
+    "materials": [
+      "vest_olive",
+      "gear_dark",
+      "steel_dark"
+    ],
+    "parts": null
+  },
+  "soldier_red": {
+    "group": "characters",
+    "obj": "characters/soldier_red/soldier_red.obj",
+    "mtl": "characters/soldier_red/soldier_red.mtl",
+    "texture": "characters/soldier_red.png",
+    "texture_size": [
+      512,
+      384
+    ],
+    "triangles": 2400,
+    "materials": [
+      "helmet_red",
+      "mask_rubber",
+      "glass_lens",
+      "filter_metal",
+      "cloth_red",
+      "vest_dark",
+      "pouch_tan",
+      "gear_dark",
+      "glove_black",
+      "boot_black"
+    ],
+    "parts": [
+      "head",
+      "chest",
+      "pelvis",
+      "upperarm_l",
+      "upperarm_r",
+      "forearm_l",
+      "forearm_r",
+      "hand_l",
+      "hand_r",
+      "thigh_l",
+      "thigh_r",
+      "shin_l",
+      "shin_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "soldier_blue": {
+    "group": "characters",
+    "obj": "characters/soldier_blue/soldier_blue.obj",
+    "mtl": "characters/soldier_blue/soldier_blue.mtl",
+    "texture": "characters/soldier_blue.png",
+    "texture_size": [
+      512,
+      384
+    ],
+    "triangles": 2400,
+    "materials": [
+      "helmet_blue",
+      "mask_rubber",
+      "glass_lens",
+      "filter_metal",
+      "cloth_blue",
+      "vest_dark",
+      "pouch_tan",
+      "gear_dark",
+      "glove_black",
+      "boot_black"
+    ],
+    "parts": [
+      "head",
+      "chest",
+      "pelvis",
+      "upperarm_l",
+      "upperarm_r",
+      "forearm_l",
+      "forearm_r",
+      "hand_l",
+      "hand_r",
+      "thigh_l",
+      "thigh_r",
+      "shin_l",
+      "shin_r",
+      "foot_l",
+      "foot_r"
+    ]
+  },
+  "map_dust_outpost": {
+    "group": "maps",
+    "obj": "maps/map_dust_outpost.obj",
+    "mtl": "maps/map_dust_outpost.mtl",
+    "texture": "maps/map_dust_outpost.png",
+    "texture_size": [
+      512,
+      512
+    ],
+    "triangles": 10492,
+    "materials": [
+      "sand",
+      "asphalt",
+      "concrete",
+      "plaster_sand",
+      "brick",
+      "concrete_dark",
+      "wood_crate",
+      "metal_rust",
+      "metal_olive",
+      "glass_lens",
+      "sandbag",
+      "paint_blue",
+      "paint_red"
+    ],
+    "parts": null
+  }
+}

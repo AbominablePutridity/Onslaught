@@ -1,0 +1,499 @@
+{
+  "name": "map_dust_outpost",
+  "frame": "Godot: Y-up, -Z forward, meters. Map origin in the center of the arena.",
+  "size": {
+    "x": 48,
+    "z": 36
+  },
+  "ground_y": 0.0,
+  "blue_spawns": [
+    {
+      "team": "blue",
+      "position": [
+        -5.25,
+        0.0,
+        15.3
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "team": "blue",
+      "position": [
+        -1.75,
+        0.0,
+        15.3
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "team": "blue",
+      "position": [
+        1.75,
+        0.0,
+        15.3
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "team": "blue",
+      "position": [
+        5.25,
+        0.0,
+        15.3
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "team": "blue",
+      "position": [
+        -5.25,
+        0.0,
+        13.4
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "team": "blue",
+      "position": [
+        -1.75,
+        0.0,
+        13.4
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "team": "blue",
+      "position": [
+        1.75,
+        0.0,
+        13.4
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "team": "blue",
+      "position": [
+        5.25,
+        0.0,
+        13.4
+      ],
+      "rotation_y_deg": 0
+    }
+  ],
+  "red_spawns": [
+    {
+      "team": "red",
+      "position": [
+        -5.25,
+        0.0,
+        -15.3
+      ],
+      "rotation_y_deg": -180
+    },
+    {
+      "team": "red",
+      "position": [
+        -1.75,
+        0.0,
+        -15.3
+      ],
+      "rotation_y_deg": -180
+    },
+    {
+      "team": "red",
+      "position": [
+        1.75,
+        0.0,
+        -15.3
+      ],
+      "rotation_y_deg": -180
+    },
+    {
+      "team": "red",
+      "position": [
+        5.25,
+        0.0,
+        -15.3
+      ],
+      "rotation_y_deg": -180
+    },
+    {
+      "team": "red",
+      "position": [
+        -5.25,
+        0.0,
+        -13.4
+      ],
+      "rotation_y_deg": -180
+    },
+    {
+      "team": "red",
+      "position": [
+        -1.75,
+        0.0,
+        -13.4
+      ],
+      "rotation_y_deg": -180
+    },
+    {
+      "team": "red",
+      "position": [
+        1.75,
+        0.0,
+        -13.4
+      ],
+      "rotation_y_deg": -180
+    },
+    {
+      "team": "red",
+      "position": [
+        5.25,
+        0.0,
+        -13.4
+      ],
+      "rotation_y_deg": -180
+    }
+  ],
+  "pickup_spawns": [
+    {
+      "type": "medkit",
+      "position": [
+        -7.2,
+        0.0,
+        5.2
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_medkit",
+      "texture": "items/item_medkit.png"
+    },
+    {
+      "type": "medkit",
+      "position": [
+        -4.2,
+        0.0,
+        -3.2
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_medkit",
+      "texture": "items/item_medkit.png"
+    },
+    {
+      "type": "armor",
+      "position": [
+        4.6,
+        0.0,
+        2.9
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_armor_vest",
+      "texture": "items/item_armor_vest.png"
+    },
+    {
+      "type": "helmet",
+      "position": [
+        -16.5,
+        4.4,
+        -6.5
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_helmet",
+      "texture": "items/item_helmet.png"
+    },
+    {
+      "type": "helmet",
+      "position": [
+        18.5,
+        0.0,
+        6.5
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_helmet",
+      "texture": "items/item_helmet.png"
+    },
+    {
+      "type": "ammo",
+      "position": [
+        10.5,
+        0.0,
+        1.5
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_ammo_box",
+      "texture": "items/item_ammo_box.png"
+    },
+    {
+      "type": "ammo",
+      "position": [
+        18.0,
+        0.0,
+        1.0
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_ammo_box",
+      "texture": "items/item_ammo_box.png"
+    },
+    {
+      "type": "ammo",
+      "position": [
+        -18.5,
+        0.0,
+        -7.0
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_ammo_box",
+      "texture": "items/item_ammo_box.png"
+    },
+    {
+      "type": "grenade",
+      "position": [
+        -14.0,
+        0.0,
+        7.4
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_grenade",
+      "texture": "items/item_grenade.png"
+    },
+    {
+      "type": "grenade",
+      "position": [
+        3.6,
+        0.0,
+        -8.4
+      ],
+      "rotation_y_deg": 0.0,
+      "model": "item_grenade",
+      "texture": "items/item_grenade.png"
+    }
+  ],
+  "architecture": [
+    {
+      "id": "perimeter",
+      "title": "Периметр",
+      "description": "Кирпично-штукатурная стена по периметру 48x36 м, высота 4.5 м, толщина 1 м."
+    },
+    {
+      "id": "bunker",
+      "title": "Центральный бункер",
+      "description": "12x8.5 м, высота 4.4 м, стены 0.45 м. 4 дверных проёма (по одному с каждой стороны), верхние окна-бойницы, 4 колонны, крыша с парапетом (игровая зона)."
+    },
+    {
+      "id": "ramp",
+      "title": "Пандус",
+      "description": "Наклонный пандус у южной стены бункера (ширина 1.8 м, уклон ~30 градусов) ведёт с земли на крышу бункера."
+    },
+    {
+      "id": "west_warehouse",
+      "title": "Западный склад",
+      "description": "9x12 м, высота 4.4 м. Широкий дверной проём с востока, дверь с юга, окна. Плоская крыша с парапетом и выходом на западный мостик."
+    },
+    {
+      "id": "east_garage",
+      "title": "Восточный гараж",
+      "description": "9x12 м, высота 4.4 м, кирпич. Широкий открытый въезд с запада (5 м), окна в тыльной и северной стене. Крыша с парапетом и выходом на восточный мостик."
+    },
+    {
+      "id": "catwalks",
+      "title": "Мостики",
+      "description": "Два металлических мостика на высоте 4.4 м соединяют крыши склада, бункера и гаража. Есть перила."
+    },
+    {
+      "id": "containers",
+      "title": "Контейнеры",
+      "description": "Два морских контейнера 6x2.44x2.6 м (ржавый на юго-западе, зелёный на северо-востоке), укрытия."
+    },
+    {
+      "id": "base_walls",
+      "title": "Стены баз",
+      "description": "Низкие бетонные стены (высота 1.6 м) перед базами с центральным разрывом 6.4 м, по краям флагштоки команд."
+    },
+    {
+      "id": "cover",
+      "title": "Укрытия",
+      "description": "Деревянные ящики (в т.ч. штабели и на крышах), бетонные барьеры, мешки с песком, бочки."
+    },
+    {
+      "id": "spawns",
+      "title": "Точки спавна",
+      "description": "8 синих (юг) и 8 красных (север) точек спавна, размечены цветными площадками на асфальте."
+    }
+  ],
+  "zones": [
+    {
+      "name": "blue_base",
+      "title": "База синих (юг)",
+      "rect": [
+        -10,
+        12,
+        10,
+        17
+      ],
+      "floor_y": 0.0
+    },
+    {
+      "name": "red_base",
+      "title": "База красных (север)",
+      "rect": [
+        -10,
+        -17,
+        10,
+        -12
+      ],
+      "floor_y": 0.0
+    },
+    {
+      "name": "south_plaza",
+      "title": "Южная площадь",
+      "rect": [
+        -12,
+        4,
+        12,
+        12
+      ],
+      "floor_y": 0.0
+    },
+    {
+      "name": "north_plaza",
+      "title": "Северная площадь",
+      "rect": [
+        -12,
+        -12,
+        12,
+        -4.5
+      ],
+      "floor_y": 0.0
+    },
+    {
+      "name": "central_bunker",
+      "title": "Центральный бункер (2-й этаж = крыша)",
+      "rect": [
+        -6,
+        -4.5,
+        6,
+        4
+      ],
+      "floor_y": 4.4
+    },
+    {
+      "name": "west_warehouse",
+      "title": "Западный склад",
+      "rect": [
+        -21,
+        -9,
+        -12,
+        3
+      ],
+      "floor_y": 4.4
+    },
+    {
+      "name": "east_garage",
+      "title": "Восточный гараж",
+      "rect": [
+        12,
+        -3,
+        21,
+        9
+      ],
+      "floor_y": 4.4
+    },
+    {
+      "name": "catwalk_west",
+      "title": "Западный мостик (крыша склада - крыша бункера)",
+      "rect": [
+        -12,
+        -2.5,
+        -6,
+        -0.5
+      ],
+      "floor_y": 4.4
+    },
+    {
+      "name": "catwalk_east",
+      "title": "Восточный мостик (крыша бункера - крыша гаража)",
+      "rect": [
+        6,
+        2.5,
+        12,
+        4.5
+      ],
+      "floor_y": 4.4
+    },
+    {
+      "name": "roof_ramp",
+      "title": "Пандус на крышу бункера",
+      "rect": [
+        2.2,
+        4.0,
+        4.0,
+        11.5
+      ],
+      "floor_y": 4.4
+    },
+    {
+      "name": "container_west",
+      "title": "Ржавый контейнер (юго-запад)",
+      "rect": [
+        -21,
+        9.06,
+        -15,
+        11.5
+      ],
+      "floor_y": 2.6
+    },
+    {
+      "name": "container_east",
+      "title": "Зелёный контейнер (северо-восток)",
+      "rect": [
+        15,
+        -11.5,
+        17.44,
+        -5.5
+      ],
+      "floor_y": 2.6
+    },
+    {
+      "name": "west_lane",
+      "title": "Западная асфальтовая дорожка",
+      "rect": [
+        -11.8,
+        -17,
+        -9.3,
+        17
+      ],
+      "floor_y": 0.0
+    },
+    {
+      "name": "east_lane",
+      "title": "Восточная асфальтовая дорожка",
+      "rect": [
+        9.3,
+        -17,
+        11.8,
+        17
+      ],
+      "floor_y": 0.0
+    },
+    {
+      "name": "west_flank",
+      "title": "Западный фланговый проход",
+      "rect": [
+        -23.5,
+        -17,
+        -21,
+        17
+      ],
+      "floor_y": 0.0
+    },
+    {
+      "name": "east_flank",
+      "title": "Восточный фланговый проход",
+      "rect": [
+        21,
+        -17,
+        23.5,
+        17
+      ],
+      "floor_y": 0.0
+    }
+  ]
+}

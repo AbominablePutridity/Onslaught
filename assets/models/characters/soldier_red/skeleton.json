@@ -1,0 +1,470 @@
+{
+  "model": "soldier_red",
+  "frame": "Godot: Y-up, -Z forward, meters; T-pose",
+  "height": 1.82,
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        0.1,
+        0.0
+      ],
+      "hit_group": null,
+      "damage_multiplier": 0.0,
+      "collider_radius": 0.0
+    },
+    {
+      "name": "pelvis",
+      "parent": "root",
+      "position": [
+        0.0,
+        0.96,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        1.08,
+        0.0
+      ],
+      "hit_group": "pelvis",
+      "damage_multiplier": 1.0,
+      "collider_radius": 0.16
+    },
+    {
+      "name": "spine",
+      "parent": "pelvis",
+      "position": [
+        0.0,
+        1.08,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "hit_group": "torso",
+      "damage_multiplier": 1.0,
+      "collider_radius": 0.17
+    },
+    {
+      "name": "chest",
+      "parent": "spine",
+      "position": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        1.5,
+        0.0
+      ],
+      "hit_group": "torso",
+      "damage_multiplier": 1.0,
+      "collider_radius": 0.18
+    },
+    {
+      "name": "neck",
+      "parent": "chest",
+      "position": [
+        0.0,
+        1.5,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        1.58,
+        0.0
+      ],
+      "hit_group": "head",
+      "damage_multiplier": 4.0,
+      "collider_radius": 0.06
+    },
+    {
+      "name": "head",
+      "parent": "neck",
+      "position": [
+        0.0,
+        1.58,
+        0.0
+      ],
+      "tail": [
+        0.0,
+        1.82,
+        0.0
+      ],
+      "hit_group": "head",
+      "damage_multiplier": 4.0,
+      "collider_radius": 0.115
+    },
+    {
+      "name": "shoulder_l",
+      "parent": "chest",
+      "position": [
+        -0.13,
+        1.46,
+        0.0
+      ],
+      "tail": [
+        -0.24,
+        1.45,
+        0.0
+      ],
+      "hit_group": "torso",
+      "damage_multiplier": 1.0,
+      "collider_radius": 0.075
+    },
+    {
+      "name": "upperarm_l",
+      "parent": "shoulder_l",
+      "position": [
+        -0.24,
+        1.45,
+        0.0
+      ],
+      "tail": [
+        -0.52,
+        1.45,
+        0.0
+      ],
+      "hit_group": "arm",
+      "damage_multiplier": 0.7,
+      "collider_radius": 0.06
+    },
+    {
+      "name": "forearm_l",
+      "parent": "upperarm_l",
+      "position": [
+        -0.52,
+        1.45,
+        0.0
+      ],
+      "tail": [
+        -0.77,
+        1.45,
+        0.0
+      ],
+      "hit_group": "arm",
+      "damage_multiplier": 0.7,
+      "collider_radius": 0.052
+    },
+    {
+      "name": "hand_l",
+      "parent": "forearm_l",
+      "position": [
+        -0.77,
+        1.45,
+        0.0
+      ],
+      "tail": [
+        -0.9,
+        1.45,
+        0.0
+      ],
+      "hit_group": "hand",
+      "damage_multiplier": 0.5,
+      "collider_radius": 0.055
+    },
+    {
+      "name": "shoulder_r",
+      "parent": "chest",
+      "position": [
+        0.13,
+        1.46,
+        0.0
+      ],
+      "tail": [
+        0.24,
+        1.45,
+        0.0
+      ],
+      "hit_group": "torso",
+      "damage_multiplier": 1.0,
+      "collider_radius": 0.075
+    },
+    {
+      "name": "upperarm_r",
+      "parent": "shoulder_r",
+      "position": [
+        0.24,
+        1.45,
+        0.0
+      ],
+      "tail": [
+        0.52,
+        1.45,
+        0.0
+      ],
+      "hit_group": "arm",
+      "damage_multiplier": 0.7,
+      "collider_radius": 0.06
+    },
+    {
+      "name": "forearm_r",
+      "parent": "upperarm_r",
+      "position": [
+        0.52,
+        1.45,
+        0.0
+      ],
+      "tail": [
+        0.77,
+        1.45,
+        0.0
+      ],
+      "hit_group": "arm",
+      "damage_multiplier": 0.7,
+      "collider_radius": 0.052
+    },
+    {
+      "name": "hand_r",
+      "parent": "forearm_r",
+      "position": [
+        0.77,
+        1.45,
+        0.0
+      ],
+      "tail": [
+        0.9,
+        1.45,
+        0.0
+      ],
+      "hit_group": "hand",
+      "damage_multiplier": 0.5,
+      "collider_radius": 0.055
+    },
+    {
+      "name": "thigh_l",
+      "parent": "pelvis",
+      "position": [
+        -0.1,
+        0.94,
+        0.0
+      ],
+      "tail": [
+        -0.1,
+        0.52,
+        0.0
+      ],
+      "hit_group": "leg",
+      "damage_multiplier": 0.75,
+      "collider_radius": 0.09
+    },
+    {
+      "name": "shin_l",
+      "parent": "thigh_l",
+      "position": [
+        -0.1,
+        0.52,
+        0.0
+      ],
+      "tail": [
+        -0.1,
+        0.1,
+        0.0
+      ],
+      "hit_group": "leg",
+      "damage_multiplier": 0.75,
+      "collider_radius": 0.075
+    },
+    {
+      "name": "foot_l",
+      "parent": "shin_l",
+      "position": [
+        -0.1,
+        0.1,
+        0.0
+      ],
+      "tail": [
+        -0.1,
+        0.03,
+        -0.16
+      ],
+      "hit_group": "foot",
+      "damage_multiplier": 0.6,
+      "collider_radius": 0.06
+    },
+    {
+      "name": "thigh_r",
+      "parent": "pelvis",
+      "position": [
+        0.1,
+        0.94,
+        0.0
+      ],
+      "tail": [
+        0.1,
+        0.52,
+        0.0
+      ],
+      "hit_group": "leg",
+      "damage_multiplier": 0.75,
+      "collider_radius": 0.09
+    },
+    {
+      "name": "shin_r",
+      "parent": "thigh_r",
+      "position": [
+        0.1,
+        0.52,
+        0.0
+      ],
+      "tail": [
+        0.1,
+        0.1,
+        0.0
+      ],
+      "hit_group": "leg",
+      "damage_multiplier": 0.75,
+      "collider_radius": 0.075
+    },
+    {
+      "name": "foot_r",
+      "parent": "shin_r",
+      "position": [
+        0.1,
+        0.1,
+        0.0
+      ],
+      "tail": [
+        0.1,
+        0.03,
+        -0.16
+      ],
+      "hit_group": "foot",
+      "damage_multiplier": 0.6,
+      "collider_radius": 0.06
+    }
+  ],
+  "parts": [
+    {
+      "bone": "pelvis",
+      "obj": "parts/pelvis.obj",
+      "hit_group": "pelvis",
+      "damage_multiplier": 1.0
+    },
+    {
+      "bone": "chest",
+      "obj": "parts/chest.obj",
+      "hit_group": "torso",
+      "damage_multiplier": 1.0
+    },
+    {
+      "bone": "head",
+      "obj": "parts/head.obj",
+      "hit_group": "head",
+      "damage_multiplier": 4.0
+    },
+    {
+      "bone": "upperarm_l",
+      "obj": "parts/upperarm_l.obj",
+      "hit_group": "arm",
+      "damage_multiplier": 0.7
+    },
+    {
+      "bone": "forearm_l",
+      "obj": "parts/forearm_l.obj",
+      "hit_group": "arm",
+      "damage_multiplier": 0.7
+    },
+    {
+      "bone": "hand_l",
+      "obj": "parts/hand_l.obj",
+      "hit_group": "hand",
+      "damage_multiplier": 0.5
+    },
+    {
+      "bone": "upperarm_r",
+      "obj": "parts/upperarm_r.obj",
+      "hit_group": "arm",
+      "damage_multiplier": 0.7
+    },
+    {
+      "bone": "forearm_r",
+      "obj": "parts/forearm_r.obj",
+      "hit_group": "arm",
+      "damage_multiplier": 0.7
+    },
+    {
+      "bone": "hand_r",
+      "obj": "parts/hand_r.obj",
+      "hit_group": "hand",
+      "damage_multiplier": 0.5
+    },
+    {
+      "bone": "thigh_l",
+      "obj": "parts/thigh_l.obj",
+      "hit_group": "leg",
+      "damage_multiplier": 0.75
+    },
+    {
+      "bone": "shin_l",
+      "obj": "parts/shin_l.obj",
+      "hit_group": "leg",
+      "damage_multiplier": 0.75
+    },
+    {
+      "bone": "foot_l",
+      "obj": "parts/foot_l.obj",
+      "hit_group": "foot",
+      "damage_multiplier": 0.6
+    },
+    {
+      "bone": "thigh_r",
+      "obj": "parts/thigh_r.obj",
+      "hit_group": "leg",
+      "damage_multiplier": 0.75
+    },
+    {
+      "bone": "shin_r",
+      "obj": "parts/shin_r.obj",
+      "hit_group": "leg",
+      "damage_multiplier": 0.75
+    },
+    {
+      "bone": "foot_r",
+      "obj": "parts/foot_r.obj",
+      "hit_group": "foot",
+      "damage_multiplier": 0.6
+    }
+  ],
+  "hit_groups": {
+    "head": {
+      "damage_multiplier": 4.0,
+      "description": "\u0413\u043e\u043b\u043e\u0432\u0430 / \u0448\u0435\u044f (\u0445\u0435\u0434\u0448\u043e\u0442)"
+    },
+    "torso": {
+      "damage_multiplier": 1.0,
+      "description": "\u0413\u0440\u0443\u0434\u044c, \u0436\u0438\u0432\u043e\u0442, \u043f\u043b\u0435\u0447\u0438"
+    },
+    "pelvis": {
+      "damage_multiplier": 1.0,
+      "description": "\u0422\u0430\u0437"
+    },
+    "arm": {
+      "damage_multiplier": 0.7,
+      "description": "\u041f\u0440\u0435\u0434\u043f\u043b\u0435\u0447\u044c\u0435 \u0438 \u043f\u043b\u0435\u0447\u043e"
+    },
+    "hand": {
+      "damage_multiplier": 0.5,
+      "description": "\u041a\u0438\u0441\u0442\u0438"
+    },
+    "leg": {
+      "damage_multiplier": 0.75,
+      "description": "\u0411\u0435\u0434\u0440\u043e \u0438 \u0433\u043e\u043b\u0435\u043d\u044c"
+    },
+    "foot": {
+      "damage_multiplier": 0.6,
+      "description": "\u0421\u0442\u043e\u043f\u044b"
+    }
+  },
+  "ragdoll_hint": "Each part OBJ is rigid; attach it to a RigidBody3D, join neighbours with joints. Capsule colliders per bone use collider_radius and bone position->tail segment."
+}
